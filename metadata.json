@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Academy",
+  "description": "Navy and white online learning platform with structured courses, progress tracking, and an AI study tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
