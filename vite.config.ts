@@ -4,7 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default efineConfig({ base: '/online-course/'}) => {
+export default defineConfig(() => {
   return {
     base: './',
     plugins: [
